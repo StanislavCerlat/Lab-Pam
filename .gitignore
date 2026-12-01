@@ -1,0 +1,17 @@
+# IDE and OS files
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+*.log
+
+# Flutter & Dart build artifacts
+**/build/
+**/.dart_tool/
+**/.pub/
+**/.pub-cache/
+**/.flutter-plugins-dependencies
+**/.flutter-plugins
+**/ios/Flutter/.last_build_id
